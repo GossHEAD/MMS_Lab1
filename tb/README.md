@@ -75,4 +75,4 @@ tb/run_one.sh codec_spec_example_test 2026
 | CODEC-02 | encode инвертирует последний бит кода `b` | `rtl/Codec.sv:100` |
 | CODEC-03 | decode заменяет `c` (`0x63`) на `b` (`0x62`) | `rtl/Codec.sv:233` |
 
-Подробные отчеты находятся в `reports/`. Пояснения для проверки и демонстрации находятся в `guide/`.
+Подробные отчеты находятся в `reports/`
