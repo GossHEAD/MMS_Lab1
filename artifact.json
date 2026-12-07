@@ -1,0 +1,22 @@
+{
+  "module": "Codec",
+  "api_version": 1,
+  "files": {
+    "LICENSE": "6dda77a83f649c9b0509273c2bf6a8111a12a03f515a39dd653d28e5930a03fd",
+    "Makefile": "5959f6a9465b765d930b5fad339fbab440317bd3649fda7fc38596e267dd691f",
+    "README.md": "7adae21df49c181da6e8ad4eeaa9e7009d84d8061f569d02e2d085b98eb4712c",
+    "docs/huffman/README.md": "3045c2a0f17dcb397bfaa11930fa9af232f6a4c80c07592b8c080ac70d969449",
+    "docs/huffman/algorithm.md": "2bee538a490c626428c2b6f9bf28b09bbf58fabc9c79083d74e948aa0fd3a641",
+    "docs/huffman/assignment-1.md": "dcad9e299cbad512c2f11f0a2537fe8a18a9ad20399a35b2d3fe15c46fec54bc",
+    "docs/huffman/cpp-api.md": "55a5389579d63921fa3da94a09b304fbed1377ff6e37e69bb20f6aba8a40a7ea",
+    "docs/huffman/interfaces.md": "89d4ac08cc7383a4f3ada2c5d2543c857b3ee6006611e6a0d3c704160b15ec36",
+    "docs/huffman/registers.md": "6b8e29abd5456bce65782175fcc1dd02237cdb6327c733102cebb64b58f23702",
+    "docs/report-template.md": "7d03998c90e4f500745577429a02222085ab29f0040aa9ad6701dce9e013fe21",
+    "report-template.md": "7d03998c90e4f500745577429a02222085ab29f0040aa9ad6701dce9e013fe21",
+    "rtl/Codec.sv": "f4515985ca38f061150596940d305593570782cfee15b26b825192252cf5fb37",
+    "scripts/bootstrap.py": "ee316736c20d5fb1c390d0f49d3cfdb2f3af795eb75fa216ab4f6aea47cf2a9c",
+    "scripts/run_uvm.py": "985adcd4b29e92d4e8db037de63c0cc66615f8d75d4427605615946ec9b23b08",
+    "smoke.sv": "6b08985696e8c4df5c76a59c3d83f24157c663dfb72665ff45df52634d35fe35",
+    "uvm_tb.sv": "366a1ffe5605fafbbc6d44cb9d0182c889fddced24aa79c85b15855f39e03de0"
+  }
+}
