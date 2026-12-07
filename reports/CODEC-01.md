@@ -2,10 +2,10 @@
 
 ## Сведения
 
-- ФИО, группа: Богданов Александр Евгеньевич, Р4219
+- ФИО, группа: Богданов Александр Евгеньевич, P4219
 - Задание: 1 RTL/UVM, модуль `Codec`.
 - SHA-256 `artifact.json`: `292d7ce59b6ece0bb407524ba864e07e273b11feebea2b39cde407e8301c69f5`.
-- Окружение: Fedora, Verilator 5.052, Accellera UVM 2020.3.1, seed 2026; контейнер и commit не использовались.
+- Окружение: Fedora, Verilator 5.052, Accellera UVM 2020.3.1, seed 2026; контейнер не использовался; код и история изменений: https://github.com/GossHEAD/MMS_Lab1.
 - ID: CODEC-01, постоянный нулевой `io_res_bits_bcnt`.
 
 ## Описание проблемы
